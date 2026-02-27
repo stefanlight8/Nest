@@ -1,0 +1,10 @@
+[workspace]
+members = ["crates/nest-*"]
+resolver = "3"
+
+[workspace.package]
+edition = "2024"
+license = "Zlib"
+
+[workspace.dependencies]
+diesel = "<=2.3"
